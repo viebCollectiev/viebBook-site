@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
 
-const geist = Geist({ variable: "--font-geist", subsets: ["latin"] });
+const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
@@ -16,16 +16,13 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#14211C",
+  themeColor: "#000319",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="de"
-      className={`${geist.variable} ${geistMono.variable} bg-night antialiased`}
-    >
-      <body className="min-h-dvh bg-night">{children}</body>
+    <html lang="de" className={`${inter.variable} ${geistMono.variable} antialiased`}>
+      <body className="min-h-dvh font-sans">{children}</body>
     </html>
   );
 }
