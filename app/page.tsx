@@ -7,7 +7,7 @@ const byKey = Object.fromEntries(features.map((f) => [f.key, f]));
 
 function AppWindow() {
   return (
-    <div className="relative mx-auto w-full max-w-5xl">
+    <div className="relative mx-auto w-full max-w-5xl text-left">
       <div className="pointer-events-none absolute -inset-x-10 -top-10 bottom-0 rounded-[40px] bg-[radial-gradient(60%_60%_at_50%_30%,rgba(110,190,150,.25),transparent_70%)] blur-2xl" />
       <div className="relative overflow-hidden rounded-2xl bg-[#111815] ring-1 ring-white/10 shadow-[0_40px_120px_-40px_rgba(0,0,0,.9)]">
         <div className="flex items-center gap-2 border-b border-white/5 px-4 py-3">
